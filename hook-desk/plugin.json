@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hook-desk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sourced hook analysis and opening-line drafts from posts you provide. Skills only; no network calls.",
   "author": {
     "name": "KellerAI",
